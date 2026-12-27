@@ -72,3 +72,7 @@ Recomendação de trabalho, sujeita à aprovação: página própria estática, 
 ## Uso do emoji de olhos
 
 Usar com moderação. Na página de links, os olhos ficam só na bio aprovada (“A SRS em dia com você 👀”), não no título, rodapé ou em todos os cards. O gesto visual de olhos é reservado para bastidores/story pontual.
+
+## Regra de entrada de item
+
+Item só entra na página de links quando a matéria sair ou estiver agendada com legenda prometendo o link. Atualizar a página de links faz parte do fluxo de agendamento/publicação, nunca antes de a matéria existir para o público. Correção do SRS em 27/12/2026.

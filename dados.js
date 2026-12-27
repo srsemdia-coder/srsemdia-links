@@ -87,23 +87,5 @@ window.SRS_LINKS = [
         nota: "Inscrição abre em 22/02/2027"
       }
     ]
-  },
-  {
-    id: "relogios-led-2027",
-    editoria: "Saiu no site",
-    cor: "#171717",
-    titulo: "Dois relógios de LED vêm aí. Você viu?",
-    resumo: "Concessão para relógios digitais de hora e temperatura no Centro Municipal de Eventos e na Praça Central de Eventos. Propostas até 04/02/2027, às 08h29.",
-    dataPost: "janeiro/2027",
-    prazoTexto: "Propostas até 04/02/2027, às 08h29",
-    prazoISO: "2027-02-04",
-    fonte: "PNCP, Concorrência Eletrônica 014/2026 da Prefeitura",
-    botoes: [
-      {
-        rotulo: "Edital no PNCP",
-        url: "https://pncp.gov.br/app/editais/18192898000102/2026/253",
-        tipo: "documento"
-      }
-    ]
   }
 ];
