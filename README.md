@@ -75,4 +75,4 @@ Usar com moderação. Na página de links, os olhos ficam só na bio aprovada (�
 
 ## Regra de entrada de item
 
-Item só entra na página de links quando a matéria sair ou estiver agendada com legenda prometendo o link. Atualizar a página de links faz parte do fluxo de agendamento/publicação, nunca antes de a matéria existir para o público. Correção do SRS em 27/12/2026.
+A página de links é atualizada sempre no horário agendado do post, nunca antes. Item só entra quando a matéria sair para o público; atualizar a página faz parte do fluxo de publicação no horário do post. Regra do SRS, refinada em 27/12/2026.

@@ -5,24 +5,6 @@
 
 window.SRS_LINKS = [
   {
-    id: "coleta-lixo-virada-2026",
-    editoria: "Utilidade",
-    cor: "#0E9F6E",
-    titulo: "Coleta de lixo na virada: anota os dias",
-    resumo: "Quinta 31/12 a coleta começa mais cedo, às 17h30. Sexta 01/01 não tem coleta. Sábado 02/01 volta ao normal.",
-    dataPost: "28/12/2026",
-    prazoTexto: "31/12: lixo na rua antes das 17h30",
-    prazoISO: "2026-12-31",
-    fonte: "Prefeitura de Santa Rita do Sapucaí, post oficial de 23/12/2026",
-    botoes: [
-      {
-        rotulo: "Ver comunicado oficial",
-        url: "https://www.instagram.com/p/DhTHs3BFi21/",
-        tipo: "fonte"
-      }
-    ]
-  },
-  {
     id: "camara-recesso-2026",
     editoria: "Utilidade",
     cor: "#0E9F6E",
