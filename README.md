@@ -1,6 +1,6 @@
 # Página de links — @srsemdia
 
-Criada em 27/12/2026. Status: pronta para aprovação na conversa principal. **Não publicada.** Não alterar o link da bio sem aprovação explícita do SRS.
+Criada em 27/12/2026. Publicada na Cloudflare em https://srsemdia.srsemdia.workers.dev/ a partir do repositório https://github.com/srsemdia-coder/srsemdia-links. Não alterar o link da bio sem aprovação explícita do SRS na conversa principal.
 
 ## O que é
 
@@ -20,6 +20,7 @@ A ordem na página é automática pelo prazo mais próximo (`prazoISO`).
 - `styles.css` — visual Manchete Quente, mobile-first.
 - `dados.js` — **itens editáveis**. É aqui que a redação mexe a cada novo post.
 - `app.js` — monta os cards a partir de `dados.js` e ordena por prazo.
+- `wrangler.jsonc` e `.assetsignore` — configuração da publicação estática na Cloudflare.
 - `assets/perfil.svg` — versão vetorial da foto de perfil aprovada, para o repositório ficar só com arquivos de texto.
 
 Sem anúncio, sem rastreamento e sem fonte externa. Só HTML, CSS e JavaScript simples.
