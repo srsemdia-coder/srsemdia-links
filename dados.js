@@ -5,6 +5,24 @@
 
 window.SRS_LINKS = [
   {
+    id: "camara-recesso-2026",
+    editoria: "Utilidade",
+    cor: "#0E9F6E",
+    titulo: "Precisa da Câmara? Ela está em recesso",
+    resumo: "Atendimento presencial parado de 24/12/2026 a 03/01/2027. O expediente normal volta na segunda, 04/01/2027. Não dê viagem perdida.",
+    dataPost: "27/12/2026",
+    prazoTexto: "Volta em 04/01/2027",
+    prazoISO: "2027-01-04",
+    fonte: "@camarasrs, comunicado de 24/12/2026",
+    botoes: [
+      {
+        rotulo: "Ver comunicado oficial",
+        url: "https://www.instagram.com/p/DhVjJGMIgUM/",
+        tipo: "fonte"
+      }
+    ]
+  },
+  {
     id: "carnaval-comerciantes-2027",
     editoria: "Saiu no site",
     cor: "#171717",
