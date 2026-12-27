@@ -5,6 +5,24 @@
 
 window.SRS_LINKS = [
   {
+    id: "coleta-lixo-virada-2026",
+    editoria: "Utilidade",
+    cor: "#0E9F6E",
+    titulo: "Coleta de lixo na virada: anota os dias",
+    resumo: "Quinta 31/12 a coleta começa mais cedo, às 17h30. Sexta 01/01 não tem coleta. Sábado 02/01 volta ao normal.",
+    dataPost: "28/12/2026",
+    prazoTexto: "31/12: lixo na rua antes das 17h30",
+    prazoISO: "2026-12-31",
+    fonte: "Prefeitura de Santa Rita do Sapucaí, post oficial de 23/12/2026",
+    botoes: [
+      {
+        rotulo: "Ver comunicado oficial",
+        url: "https://www.instagram.com/p/DhTHs3BFi21/",
+        tipo: "fonte"
+      }
+    ]
+  },
+  {
     id: "camara-recesso-2026",
     editoria: "Utilidade",
     cor: "#0E9F6E",
@@ -67,6 +85,24 @@ window.SRS_LINKS = [
         url: "https://institutoideap.org.br/concursos/36",
         tipo: "documento",
         nota: "Inscrição abre em 22/02/2027"
+      }
+    ]
+  },
+  {
+    id: "relogios-led-2027",
+    editoria: "Saiu no site",
+    cor: "#171717",
+    titulo: "Dois relógios de LED vêm aí. Você viu?",
+    resumo: "Concessão para relógios digitais de hora e temperatura no Centro Municipal de Eventos e na Praça Central de Eventos. Propostas até 04/02/2027, às 08h29.",
+    dataPost: "janeiro/2027",
+    prazoTexto: "Propostas até 04/02/2027, às 08h29",
+    prazoISO: "2027-02-04",
+    fonte: "PNCP, Concorrência Eletrônica 014/2026 da Prefeitura",
+    botoes: [
+      {
+        rotulo: "Edital no PNCP",
+        url: "https://pncp.gov.br/app/editais/18192898000102/2026/253",
+        tipo: "documento"
       }
     ]
   }
