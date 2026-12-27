@@ -5,6 +5,35 @@
 
 window.SRS_LINKS = [
   {
+    id: "carnaval-comerciantes-2027",
+    editoria: "Saiu no site",
+    cor: "#171717",
+    titulo: "Quer vender no Carnaval 2027? Anota o prazo",
+    resumo: "São 19 vagas para comerciantes na Praça Central de Eventos. O pré-cadastro no Sympla dura só 4 dias e exige CNPJ ativo em Santa Rita há pelo menos 12 meses.",
+    dataPost: "27/12/2026",
+    prazoTexto: "Pré-cadastro: 11/01, às 8h, até 14/01/2027, às 23h45",
+    prazoISO: "2027-01-14",
+    fonte: "Prefeitura de Santa Rita do Sapucaí, Edital de Permissão de Uso 011/SMCELT/2026",
+    botoes: [
+      {
+        rotulo: "Pré-cadastro no Sympla",
+        url: "https://www.sympla.com.br/evento/prE-cadastro-praCa-de-alimentaCAo-carnaval-2027/3685386",
+        tipo: "acao",
+        nota: "Abre em 11/01/2027"
+      },
+      {
+        rotulo: "Edital e fonte oficial",
+        url: "https://www.pmsrs.mg.gov.br/prefeitura-publica-edital-para-comerciantes-interessados-em-atuar-no-carnaval-2027/",
+        tipo: "fonte"
+      },
+      {
+        rotulo: "Mapa do evento",
+        url: "https://drive.google.com/file/d/1x4MiJUa2p6bCWSLJbxjCNkFNHUmUMwaU/view?usp=sharing",
+        tipo: "documento"
+      }
+    ]
+  },
+  {
     id: "concurso-camara-2026",
     editoria: "Saiu no site",
     cor: "#171717",
