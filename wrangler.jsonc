@@ -1,1 +1,18 @@
-{"assets":{"directory":".","html_handling":"auto-trailing-slash","not_found_handling":"none"},"compatibility_date":"2025-01-01","name":"srsemdia","preview_urls":false,"workers_dev":true}
+{
+  "name": "srsemdia",
+  "compatibility_date": "2025-01-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "main": "worker.js",
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "none"
+  },
+  "kv_namespaces": [
+    {
+      "binding": "LINKS_KV"
+    }
+  ]
+}
